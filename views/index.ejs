@@ -1,0 +1,27 @@
+<%- include('partials/header') %>
+
+<h1>Blog Posts</h1>
+<div class="filters">
+  <a href="/">All</a>
+  <a href="/?category=Tech">Tech</a>
+  <a href="/?category=Lifestyle">Lifestyle</a>
+  <a href="/?category=Education">Education</a>
+</div>
+
+<section class="post-grid">
+  <% if (posts.length === 0) { %>
+    <p>No posts found.</p>
+  <% } else { %>
+    <% posts.forEach(post => { %>
+      <article class="card">
+        <span class="badge"><%= post.category %></span>
+        <h2><a href="/post/<%= post._id %>"><%= post.title %></a></h2>
+        <p class="date"><%= new Date(post.createdAt).toLocaleDateString() %></p>
+        <p class="excerpt"><%- post.content.replace(/<[^>]*>?/gm, '').substring(0, 120) %>...</p>
+        <a href="/post/<%= post._id %>" class="read-more">Read More &rarr;</a>
+      </article>
+    <% }) %>
+  <% } %>
+</section>
+
+<%- include('partials/footer') %>

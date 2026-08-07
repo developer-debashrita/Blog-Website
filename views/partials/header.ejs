@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevBlog</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <!-- Free Open-Source TinyMCE CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tinymce/6.8.2/tinymce.min.js"></script>
+  <script>
+    tinymce.init({
+      selector: '#richTextEditor',
+      plugins: 'lists link image code',
+      toolbar: 'undo redo | styleselect | bold italic | alignleft aligncenter alignright | bullist numlist outdent indent | code',
+      height: 350
+    });
+  </script>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="/" class="brand">DevBlog</a>
+    <div>
+      <a href="/">Home</a>
+      <a href="/create" class="btn">New Post</a>
+    </div>
+  </nav>
+  <main class="container">
