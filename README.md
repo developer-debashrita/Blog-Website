@@ -39,5 +39,5 @@ A web publishing platform supporting rich-text post creation, category filtering
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/](https://github.com/)<developer-debashrita>/Blog-Website.git
+   git clone https://github.com/developer-debashrita/blog-website.git
    cd blog-website
