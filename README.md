@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 📝 DevBlog — Full-Stack Publishing Platform
 
 ![Build Status](https://github.com/<your-username>/blog-website/actions/workflows/ci.yml/badge.svg)
